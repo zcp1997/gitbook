@@ -29,6 +29,7 @@
     * [2026-11-16](hermes-agent/zai-hua-zhou-bao/2026-11-16.md)
     * [2026-11-23](hermes-agent/zai-hua-zhou-bao/2026-11-23.md)
     * [2026-11-30](hermes-agent/zai-hua-zhou-bao/2026-11-30.md)
+    * [2026-12-07](hermes-agent/zai-hua-zhou-bao/2026-12-07.md)
   * [MiMo Voice Clone 与 Telegram 语音发送](hermes-agent/mimo-voice-clone-telegram-yu-yin.md)
 * [服务器运维](fu-wu-qi-yun-wei/README.md)
   * [常见工具脚本](fu-wu-qi-yun-wei/chang-jian-gong-ju-jiao-ben.md)
