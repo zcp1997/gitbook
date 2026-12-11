@@ -43,3 +43,8 @@
     * [XHSUHD Docker 与 ffmpeg 录播转存](fu-wu-qi-yun-wei/shi-pin-chu-li/xhsuhd-docker-he-ffmpeg-lu-bo-zhuan-cun.md)
     * [M3U Go 代理部署](fu-wu-qi-yun-wei/shi-pin-chu-li/m3u-go-dai-li-bu-shu.md)
     * [递归合并 MP4 并加入黑场淡入淡出](fu-wu-qi-yun-wei/shi-pin-chu-li/di-gui-he-bing-mp4-bing-jia-ru-hei-chang-dan-ru-dan-chu.md)
+* [每日信息流](mei-ri-xin-xi-liu/README.md)
+  * [论坛观察日报](mei-ri-xin-xi-liu/lun-tan-ri-bao/README.md)
+    * [2026-12-11](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-11.md)
+  * [小红书脱水日报](mei-ri-xin-xi-liu/xiao-hong-shu/README.md)
+    * [2026-12-11](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-11.md)
