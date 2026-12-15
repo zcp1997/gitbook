@@ -48,6 +48,8 @@
   * [论坛观察日报](mei-ri-xin-xi-liu/lun-tan-ri-bao/README.md)
     * [2026-12-11](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-11.md)
     * [2026-12-14](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-14.md)
+    * [2026-12-15](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-15.md)
   * [小红书脱水日报](mei-ri-xin-xi-liu/xiao-hong-shu/README.md)
     * [2026-12-11](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-11.md)
     * [2026-12-14](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-14.md)
+    * [2026-12-15](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-15.md)
