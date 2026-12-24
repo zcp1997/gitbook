@@ -55,6 +55,7 @@
     * [2026-12-21](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-21.md)
     * [2026-12-22](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-22.md)
     * [2026-12-23](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-23.md)
+    * [2026-12-24](mei-ri-xin-xi-liu/lun-tan-ri-bao/2026-12-24.md)
   * [小红书脱水日报](mei-ri-xin-xi-liu/xiao-hong-shu/README.md)
     * [2026-12-11](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-11.md)
     * [2026-12-14](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-14.md)
@@ -65,3 +66,4 @@
     * [2026-12-21](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-21.md)
     * [2026-12-22](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-22.md)
     * [2026-12-23](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-23.md)
+    * [2026-12-24](mei-ri-xin-xi-liu/xiao-hong-shu/2026-12-24.md)
